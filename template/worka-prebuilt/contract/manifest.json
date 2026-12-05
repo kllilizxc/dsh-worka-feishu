@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "codeVersion": "0.1.0",
+  "status": "missing",
+  "files": [
+    "references/api.d.ts",
+    "references/types/actions.d.ts",
+    "references/types/model.d.ts",
+    "references/types/view.d.ts"
+  ],
+  "diagnostics": [
+    "No valid published SKILL.md"
+  ],
+  "typeErrors": [
+    "actions.ts:25:110: error TS2345: Argument of type 'object' is not assignable to parameter of type 'Record<string, unknown>'.",
+    "view.tsx:3:22: error TS2307: Cannot find module '@/components/ui/button' or its corresponding type declarations.",
+    "view.tsx:4:24: error TS2307: Cannot find module '@/components/ui/checkbox' or its corresponding type declarations.",
+    "view.tsx:5:77: error TS2307: Cannot find module '@/components/ui/select' or its corresponding type declarations.",
+    "view.tsx:6:24: error TS2307: Cannot find module '@/components/ui/textarea' or its corresponding type declarations.",
+    "view.tsx:34:73: error TS7006: Parameter 'event' implicitly has an 'any' type.",
+    "view.tsx:159:152: error TS7006: Parameter 'checked' implicitly has an 'any' type."
+  ]
+}

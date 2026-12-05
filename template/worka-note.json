@@ -1,1 +1,39 @@
-{"schemaVersion":2,"version":"0.1.0","name":"飞书 (Feishu / Lark)","scenarios":"查看飞书机器人收件、补读话题并追加待办草稿。","icon":{"type":"emoji","value":"🪽"},"files":["model.ts","actions.ts","view.tsx","preview.json"]}
+{
+  "version": "0.1.0",
+  "providers": {
+    "dsh-worka-feishu": {
+      "range": "^0.1.0",
+      "source": "https://github.com/kllilizxc/dsh-worka-feishu/tree/677e8b4a145c861874642851eb22787ed0acd0fa/releases/feishu/0.1.0/any"
+    }
+  },
+  "schemaVersion": 2,
+  "name": "飞书 (Feishu / Lark)",
+  "scenarios": "查看飞书机器人收件、补读话题并追加待办草稿。",
+  "icon": {
+    "type": "emoji",
+    "value": "🪽"
+  },
+  "files": [
+    "actions.ts",
+    "model.ts",
+    "package.json",
+    "preview.json",
+    "view.tsx",
+    ".gitattributes",
+    "worka-prebuilt/contract/references/types/model.d.ts",
+    "worka-prebuilt/contract/references/types/view.d.ts",
+    "worka-prebuilt/contract/references/types/actions.d.ts",
+    "worka-prebuilt/contract/references/api.d.ts",
+    "worka-prebuilt/contract/manifest.json",
+    "worka-prebuilt/zod-config.mjs",
+    "worka-prebuilt/index.html",
+    "worka-prebuilt/entry-bundle.js",
+    "worka-prebuilt/view-runtime-57ccjbv6.js",
+    "worka-prebuilt/view-runtime.mjs",
+    "worka-prebuilt/entry-bundle.tailwind.css",
+    "worka-prebuilt/view-73aggzx4.js",
+    "worka-prebuilt/actions.mjs",
+    "worka-prebuilt/.gitignore",
+    "worka-prebuilt/manifest.json"
+  ]
+}
