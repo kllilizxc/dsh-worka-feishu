@@ -1,0 +1,1 @@
+{"schemaVersion":2,"version":"0.1.0","name":"飞书 (Feishu / Lark)","scenarios":"查看飞书机器人收件、补读话题并追加待办草稿。","icon":{"type":"emoji","value":"🪽"},"files":["model.ts","actions.ts","view.tsx","preview.json"]}

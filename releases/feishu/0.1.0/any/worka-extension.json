@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "packageName": "dsh-worka-feishu",
+  "version": "0.1.0",
+  "entry": "dist/index.js",
+  "capabilities": [
+    "feishu"
+  ],
+  "files": {
+    ".gitattributes": "d6504560a89539dfc9e0a7d9d0b37e48d526efd4b5d52f12d836704ba5545256",
+    ".gitignore": "e2656d20332bae416461a0f897fa0b2b0873361be96acc464fcb184feaa7c2df",
+    "README.md": "e1aac587d650016f00f12fb5ac6a15d3b69fe8cd5406923a730c8304ce9a8caa",
+    "cordis.patch.yml": "b26a74cae54877af46c750ac890ecb51032e5bc5559e40c01b0273691258631d",
+    "dist/index.js": "345cf6760ed50f4b569f3b46c1bb0003c5817ced6eaced3a0bf67fb230387e46",
+    "package.json": "76a649c2d2367a8f9ca810c26233832dfc2efd934b957ba6c3c33612a089d85c"
+  },
+  "dataVersion": 1,
+  "integrity": "sha256-74253600c63d0fea4d19771e4c184fbdf8def8f6bb105e2c020e084d25b324fb"
+}

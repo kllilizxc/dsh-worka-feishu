@@ -1,0 +1,13 @@
+{
+  "schemaVersion":1,
+  "id":"dsh-worka-feishu",
+  "title":"飞书 (Feishu / Lark)",
+  "status":"ready",
+  "compatibility":{"worka":">=0.3.48 <0.4.0"},
+  "backend":{"packageName":"dsh-worka-feishu","build":true},
+  "capabilities":["feishu"],
+  "files":["template/worka-note.json","template/model.ts","template/actions.ts","template/view.tsx","template/preview.json"],
+  "requirements":["Node 24+。需要企业自建应用和本机权限为 0600 的凭据文件。"],
+  "verification":["目标包运行 bun test。在 Worka 中通过合成消息核对分流和待办。"],
+  "icon":{"type":"emoji","value":"🪽"}
+}
